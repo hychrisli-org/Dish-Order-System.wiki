@@ -14,4 +14,24 @@ GRANT ALL ON dos.* to 'dosuser'@'localhost';
 
 * After this setup, please configure environment variable DOSUSER_PASS with your password
 
-### 
+### Download Code
+
+* If only need the master, pull from the master
+* If need to test pull request. Please refer to this link https://help.github.com/articles/checking-out-pull-requests-locally/
+
+### Run with Maven 
+
+* Configure environment variables locally
+
+```bash
+export DOSUSER_PASS=<your password>
+```
+* Go the the root directory of the project (there's pom.xml file)
+* mvn install or package to compile
+* mvn spring-boot:run to execute
+
+### Interact with RESTful API
+
+* Swagger UI is the best way http://localhost:8080/dos/api/swagger-ui.html
+
+
