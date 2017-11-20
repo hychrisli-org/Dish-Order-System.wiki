@@ -34,8 +34,8 @@ git fetch upstream
 export DOSUSER_PASS=<your password>
 ```
 * Go the the root directory of the project (there's pom.xml file)
-* mvn install or package to compile
-* mvn spring-boot:run to execute
+* ```bash mvn install ``` to compile
+* ```bash mvn spring-boot:run ``` to execute
 
 ### Interact with RESTful API
 
