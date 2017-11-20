@@ -19,6 +19,11 @@ GRANT ALL ON dos.* to 'dosuser'@'localhost';
 * If only need the master, pull from the master
 * If need to test pull request. Please refer to this link https://help.github.com/articles/checking-out-pull-requests-locally/
 
+```bash
+git clone git@github.com:yourname/Dish-Order-System.git
+git fetch
+```
+
 ### Run with Maven 
 
 * Configure environment variables locally
