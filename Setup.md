@@ -19,7 +19,7 @@ GRANT ALL ON dos.* to 'dosuser'@'localhost';
 * If only need the master, pull from the master
 * If need to test pull request. Please refer to this link https://help.github.com/articles/checking-out-pull-requests-locally/
 
-https://docs.google.com/document/d/1-6R5QmdRZ_pDc0fGhaW3BoGBWQgVSohxw0YC8tROiFg/edit#
+* Collaboration guide: https://docs.google.com/document/d/1-6R5QmdRZ_pDc0fGhaW3BoGBWQgVSohxw0YC8tROiFg/edit#
 
 ```bash
 git clone git@github.com:yourname/Dish-Order-System.git
