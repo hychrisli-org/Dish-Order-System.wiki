@@ -21,7 +21,7 @@ git fetch upstream
 CREATE database dos;
 CREATE USER 'dosuser'@'localhost' identified by -- < specify your password>;
 ```
-* Go to the project root ``` \<dir\>\/Dish-Order-System ``` and run the following bash commands: 
+* Go to the project root ``` <dir>/Dish-Order-System ``` and run the following bash commands: 
 ```BASH
 mysql -u root -p < DDL/dish-order-system-ddl.sql
 ```
