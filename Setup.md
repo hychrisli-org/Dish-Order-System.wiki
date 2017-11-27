@@ -4,16 +4,6 @@
 * MySQL
 * Maven
 
-###  Database setup
-* Run the following statements as root
-```SQL
-CREATE database dos;
-CREATE USER 'dosuser'@'localhost' identified by -- < specify your password>;
-GRANT ALL ON dos.* to 'dosuser'@'localhost';
-```
-
-* After this setup, please configure environment variable DOSUSER_PASS with your password
-
 ### Download Code
 
 * If only need the master, pull from the master
@@ -25,6 +15,23 @@ GRANT ALL ON dos.* to 'dosuser'@'localhost';
 git clone git@github.com:yourname/Dish-Order-System.git
 git fetch upstream
 ```
+###  Database Setup
+* Run the following statements as root
+```SQL
+CREATE database dos;
+CREATE USER 'dosuser'@'localhost' identified by -- < specify your password>;
+```
+* Go to the project root ``` \<dir\>\/Dish-Order-System ``` and run the following bash commands: 
+```BASH
+mysql -u root -p < DDL/dish-order-system-ddl.sql
+```
+```BASH
+mysql -u root -p < DML/data.sql
+```
+
+* After this setup, please configure environment variable DOSUSER_PASS with your password
+
+
 
 ### Run with Maven 
 
