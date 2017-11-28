@@ -41,8 +41,8 @@ mysql -u root -p < DML/data.sql
 export DOSUSER_PASS=<your password>
 ```
 * Go the the root directory of the project (there's pom.xml file)
-* ```bash mvn install ``` to compile
-* ```bash mvn spring-boot:run ``` to execute
+* ``` mvn install ``` to compile
+* ``` mvn spring-boot:run ``` to execute
 
 ### Interact with RESTful API
 
